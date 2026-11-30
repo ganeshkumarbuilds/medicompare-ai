@@ -245,10 +245,17 @@ function Booking() {
             return;
         }
 
-        loadAvailableSlots(
-            selectedServiceId,
-            appointmentDate
-        );
+        loadAvailableSlots(selectedServiceId, appointmentDate);
+        const refresh = () => {
+            if (!document.hidden) loadAvailableSlots(selectedServiceId, appointmentDate, true);
+        };
+        const timer = window.setInterval(refresh, 15000);
+        window.addEventListener("focus", refresh);
+        return () => {
+            slotsRequestRef.current++;
+            window.clearInterval(timer);
+            window.removeEventListener("focus", refresh);
+        };
 
     }, [
         selectedServiceId,
@@ -258,16 +265,19 @@ function Booking() {
 
     async function loadAvailableSlots(
         serviceId,
-        date
+        date,
+        background = false
     ) {
 
         const requestId = ++slotsRequestRef.current;
 
         try {
 
-            setLoadingSlots(true);
-            setError("");
-            setAppointmentTime("");
+            if (!background) {
+                setLoadingSlots(true);
+                setError("");
+                setAppointmentTime("");
+            }
 
             const response =
                 await api.get(
@@ -293,6 +303,7 @@ function Booking() {
                     : [];
 
             setAvailableSlots(data);
+            setAppointmentTime(current => data.some(slot => slot.available && slot.time === current) ? current : "");
 
         } catch (err) {
 

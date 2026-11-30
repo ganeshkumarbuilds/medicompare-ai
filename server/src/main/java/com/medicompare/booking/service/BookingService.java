@@ -160,7 +160,7 @@ public class BookingService {
 
 
         HospitalService service =
-                hospitalServiceRepository.findById(
+                hospitalServiceRepository.findForBooking(
                         request.getServiceId()
                 ).orElseThrow(() ->
                         new IllegalArgumentException(

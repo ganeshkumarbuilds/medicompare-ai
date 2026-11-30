@@ -7,35 +7,35 @@ import {
 
 import Home from "./pages/Home";
 
-import Login from "./pages/Login";
-import Register from "./pages/Register";
-
-import AdminDashboard from "./pages/AdminDashboard";
-import AdminBookings from "./pages/AdminBookings";
-
-import Hospitals from "./pages/Hospitals";
-import HospitalForm from "./pages/HospitalForm";
-import EditHospital from "./pages/EditHospital";
-import AdminServices from "./pages/AdminServices";
-import AdminImages from "./pages/AdminImages";
-import AdminHospitalDetails from "./pages/AdminHospitalDetails";
-
-import HospitalDetails from "./pages/HospitalDetails";
-
-import Compare from "./pages/Compare";
-import Profile from "./pages/Profile";
-import AiChat from "./pages/AiChat";
-import Map from "./pages/Map";
-import Recommendations from "./pages/Recommendations";
-
-import Booking from "./pages/Booking";
-import BookingStatus from "./pages/BookingStatus";
-import ForgotPassword from "./pages/ForgotPassword";
-import ResetPassword from "./pages/ResetPassword";
-import { useEffect } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { startKeepAlive } from "./utils/keepAlive";
 
 
+const Login = lazy(() => import("./pages/Login"));
+const Register = lazy(() => import("./pages/Register"));
+
+const AdminDashboard = lazy(() => import("./pages/AdminDashboard"));
+const AdminBookings = lazy(() => import("./pages/AdminBookings"));
+
+const Hospitals = lazy(() => import("./pages/Hospitals"));
+const HospitalForm = lazy(() => import("./pages/HospitalForm"));
+const EditHospital = lazy(() => import("./pages/EditHospital"));
+const AdminServices = lazy(() => import("./pages/AdminServices"));
+const AdminImages = lazy(() => import("./pages/AdminImages"));
+const AdminHospitalDetails = lazy(() => import("./pages/AdminHospitalDetails"));
+
+const HospitalDetails = lazy(() => import("./pages/HospitalDetails"));
+
+const Compare = lazy(() => import("./pages/Compare"));
+const Profile = lazy(() => import("./pages/Profile"));
+const AiChat = lazy(() => import("./pages/AiChat"));
+const Map = lazy(() => import("./pages/Map"));
+const Recommendations = lazy(() => import("./pages/Recommendations"));
+
+const Booking = lazy(() => import("./pages/Booking"));
+const BookingStatus = lazy(() => import("./pages/BookingStatus"));
+const ForgotPassword = lazy(() => import("./pages/ForgotPassword"));
+const ResetPassword = lazy(() => import("./pages/ResetPassword"));
 const AdminProtectedRoute = ({ children }) => {
     const token = localStorage.getItem("adminToken");
     const role = localStorage.getItem("adminRole");
@@ -72,6 +72,7 @@ function App() {
 
     return (
         <BrowserRouter>
+            <Suspense fallback={<main role="status" className="p-8 text-center">Loading MediCompare?</main>}>
             <Routes>
 
                 {/* Public */}
@@ -278,6 +279,7 @@ function App() {
                 />
 
             </Routes>
+            </Suspense>
         </BrowserRouter>
     );
 }

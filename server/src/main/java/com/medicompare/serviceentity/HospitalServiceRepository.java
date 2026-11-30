@@ -8,6 +8,10 @@ import java.util.List;
 
 public interface HospitalServiceRepository extends JpaRepository<HospitalService, Long> {
 
+    @org.springframework.data.jpa.repository.Lock(jakarta.persistence.LockModeType.PESSIMISTIC_WRITE)
+    @Query("SELECT hs FROM HospitalService hs WHERE hs.id = :id")
+    java.util.Optional<HospitalService> findForBooking(@Param("id") Long id);
+
     @Query("""
         SELECT hs
         FROM HospitalService hs
