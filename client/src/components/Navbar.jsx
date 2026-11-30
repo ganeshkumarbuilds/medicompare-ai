@@ -385,7 +385,7 @@ const Navbar = () => {
 
 
     return (
-        <nav className="sticky top-0 z-50 border-b border-gray-200 bg-white">
+        <nav className="sticky top-0 z-50 border-b border-ink-200 bg-white">
             <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
 
                 {/* Logo */}
@@ -394,16 +394,16 @@ const Navbar = () => {
                     to="/hospitals"
                     className="flex items-center gap-3"
                 >
-                    <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#df7855] text-xl font-bold text-white">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-500 text-xl font-bold text-white">
                         M
                     </div>
 
                     <div>
-                        <div className="text-lg font-bold text-gray-900">
+                        <div className="text-lg font-bold text-ink-900">
                             MediCompare
                         </div>
 
-                        <div className="text-xs text-gray-500">
+                        <div className="text-xs text-ink-500">
                             Healthcare comparison
                         </div>
                     </div>
@@ -420,8 +420,8 @@ const Navbar = () => {
                             to={item.path}
                             className={`text-sm font-bold transition ${
                                 isActive(item.path)
-                                    ? "text-[#d86f4e]"
-                                    : "text-gray-700 hover:text-[#d86f4e]"
+                                    ? "text-brand-500"
+                                    : "text-ink-700 hover:text-brand-500"
                             }`}
                         >
                             {item.label}
@@ -446,14 +446,14 @@ const Navbar = () => {
                             aria-label="Notifications"
                             className={`relative flex h-10 w-10 items-center justify-center rounded-xl transition ${
                                 showNotifications
-                                    ? "bg-[#fdf0eb] text-[#d86f4e]"
-                                    : "text-gray-700 hover:bg-gray-100 hover:text-[#d86f4e]"
+                                    ? "bg-brand-50 text-brand-500"
+                                    : "text-ink-700 hover:bg-ink-100 hover:text-brand-500"
                             }`}
                         >
                             <NotificationIcon />
 
                             {unreadCount > 0 && (
-                                <span className="absolute -right-1 -top-1 flex min-h-5 min-w-5 items-center justify-center rounded-full bg-[#d86f4e] px-1 text-[10px] font-bold text-white">
+                                <span className="absolute -right-1 -top-1 flex min-h-5 min-w-5 items-center justify-center rounded-full bg-brand-500 px-1 text-[10px] font-bold text-white">
                                     {unreadCount > 99
                                         ? "99+"
                                         : unreadCount}
@@ -468,18 +468,18 @@ const Navbar = () => {
                         ================================================== */}
 
                         {showNotifications && (
-                            <div className="absolute right-0 mt-3 w-[380px] overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-xl">
+                            <div className="absolute right-0 mt-3 w-[380px] overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-xl">
 
                                 {/* Header */}
 
-                                <div className="flex items-center justify-between border-b border-gray-100 px-5 py-4">
+                                <div className="flex items-center justify-between border-b border-ink-100 px-5 py-4">
 
                                     <div>
-                                        <h3 className="text-sm font-bold text-gray-900">
+                                        <h3 className="text-sm font-bold text-ink-900">
                                             Notifications
                                         </h3>
 
-                                        <p className="mt-0.5 text-xs text-gray-500">
+                                        <p className="mt-0.5 text-xs text-ink-500">
                                             Stay updated on your appointments
                                         </p>
                                     </div>
@@ -491,7 +491,7 @@ const Navbar = () => {
                                             onClick={
                                                 markAllAsRead
                                             }
-                                            className="text-xs font-bold text-[#d86f4e] hover:text-[#bd5d3f]"
+                                            className="text-xs font-bold text-brand-500 hover:text-brand-700"
                                         >
                                             Mark all read
                                         </button>
@@ -507,7 +507,7 @@ const Navbar = () => {
                                     {loadingNotifications && (
                                         <div className="px-5 py-10 text-center">
 
-                                            <p className="text-sm font-medium text-gray-500">
+                                            <p className="text-sm font-medium text-ink-500">
                                                 Loading notifications...
                                             </p>
 
@@ -519,15 +519,15 @@ const Navbar = () => {
                                         notifications.length === 0 && (
                                             <div className="px-5 py-10 text-center">
 
-                                                <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-gray-100 text-gray-500">
+                                                <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-ink-100 text-ink-500">
                                                     <NotificationIcon />
                                                 </div>
 
-                                                <p className="mt-3 text-sm font-bold text-gray-800">
+                                                <p className="mt-3 text-sm font-bold text-ink-800">
                                                     No notifications
                                                 </p>
 
-                                                <p className="mt-1 text-xs text-gray-500">
+                                                <p className="mt-1 text-xs text-ink-500">
                                                     You're all caught up.
                                                 </p>
 
@@ -548,7 +548,7 @@ const Navbar = () => {
                                                             notification
                                                         )
                                                     }
-                                                    className="w-full border-b border-gray-100 bg-[#fffaf7] px-5 py-4 text-left transition hover:bg-gray-50"
+                                                    className="w-full border-b border-ink-100 bg-ink-50 px-5 py-4 text-left transition hover:bg-ink-50"
                                                 >
 
                                                     <div className="flex gap-3">
@@ -574,25 +574,25 @@ const Navbar = () => {
 
                                                             <div className="flex items-start justify-between gap-3">
 
-                                                                <p className="text-xs font-bold text-gray-900">
+                                                                <p className="text-xs font-bold text-ink-900">
                                                                     {getNotificationTitle(
                                                                         notification.type
                                                                     )}
                                                                 </p>
 
-                                                                <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-[#d86f4e]" />
+                                                                <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-brand-500" />
 
                                                             </div>
 
 
-                                                            <p className="mt-1 text-xs leading-5 text-gray-600">
+                                                            <p className="mt-1 text-xs leading-5 text-ink-600">
                                                                 {
                                                                     notification.message
                                                                 }
                                                             </p>
 
 
-                                                            <p className="mt-2 text-[10px] font-medium text-gray-400">
+                                                            <p className="mt-2 text-[10px] font-medium text-ink-400">
                                                                 {formatNotificationTime(
                                                                     notification.createdAt
                                                                 )}
@@ -618,7 +618,7 @@ const Navbar = () => {
 
                     <button
                         onClick={handleLogout}
-                        className="text-sm font-bold text-gray-700 transition hover:text-red-500"
+                        className="text-sm font-bold text-ink-700 transition hover:text-red-500"
                     >
                         Logout
                     </button>

@@ -1,3 +1,4 @@
+import AccountIntro from "../components/AccountIntro";
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { API_BASE_URL as API_URL } from "../config";
@@ -215,29 +216,10 @@ function Login() {
     }
 
     return (
-        <div className="flex min-h-screen items-center justify-center bg-ink-50 px-4 py-10">
+        <div className="account-layout">
+            <AccountIntro />
 
             <div className="w-full max-w-[400px] rounded-2xl border border-ink-200 bg-white p-7 shadow-sm sm:p-8">
-
-                <div className="flex items-center gap-3">
-
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-500 text-base font-bold text-white">
-                        M
-                    </div>
-
-                    <div>
-
-                        <div className="text-base font-bold tracking-tight text-ink-900">
-                            MediCompare
-                        </div>
-
-                        <div className="text-xs text-ink-400">
-                            Healthcare comparison
-                        </div>
-
-                    </div>
-
-                </div>
 
                 <h1 className="mt-6 text-2xl font-bold tracking-tight text-ink-900">
                     Welcome back
@@ -313,7 +295,7 @@ function Login() {
                             className={
                                 messageType === "error"
                                     ? "mt-4 rounded-xl border border-red-200 bg-red-50 px-3.5 py-2.5 text-[13px] text-red-700"
-                                    : "mt-4 rounded-xl border border-blue-200 bg-blue-50 px-3.5 py-2.5 text-[13px] text-blue-700"
+                                    : "mt-4 rounded-xl border border-brand-200 bg-brand-50 px-3.5 py-2.5 text-[13px] text-brand-700"
                             }
                         >
                             {message}

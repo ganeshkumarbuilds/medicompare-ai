@@ -127,16 +127,16 @@ const AdminBookings = () => {
                 return "bg-red-100 text-red-700";
 
             case "CANCELLED":
-                return "bg-gray-100 text-gray-600";
+                return "bg-ink-100 text-ink-600";
 
             case "COMPLETED":
-                return "bg-blue-100 text-blue-700";
+                return "bg-brand-100 text-brand-700";
 
             case "CONFIRMED":
-                return "bg-gray-100 text-gray-700";
+                return "bg-ink-100 text-ink-700";
 
             default:
-                return "bg-gray-100 text-gray-600";
+                return "bg-ink-100 text-ink-600";
         }
     };
 
@@ -157,18 +157,18 @@ const AdminBookings = () => {
     ];
 
     return (
-        <div className="min-h-screen bg-[#faf9f7]">
+        <div className="min-h-screen bg-ink-50">
 
             {/* Admin Header */}
-            <header className="border-b border-gray-200 bg-white">
+            <header className="border-b border-ink-200 bg-white">
                 <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
 
                     <div>
-                        <h1 className="text-2xl font-bold text-gray-900">
+                        <h1 className="text-2xl font-bold text-ink-900">
                             Booking Management
                         </h1>
 
-                        <p className="mt-1 text-sm text-gray-500">
+                        <p className="mt-1 text-sm text-ink-500">
                             Review and manage patient appointment requests.
                         </p>
                     </div>
@@ -177,7 +177,7 @@ const AdminBookings = () => {
 
                         <button
                             onClick={() => navigate("/admin")}
-                            className="rounded-xl border border-gray-300 bg-white px-4 py-2.5 text-sm font-bold text-gray-700 transition hover:border-[#df7855] hover:text-[#df7855]"
+                            className="rounded-xl border border-ink-300 bg-white px-4 py-2.5 text-sm font-bold text-ink-700 transition hover:border-brand-500 hover:text-brand-500"
                         >
                             Dashboard
                         </button>
@@ -191,7 +191,7 @@ const AdminBookings = () => {
 
                                 navigate("/admin/login");
                             }}
-                            className="rounded-xl bg-gray-900 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-gray-700"
+                            className="rounded-xl bg-ink-900 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-ink-700"
                         >
                             Logout
                         </button>
@@ -212,8 +212,8 @@ const AdminBookings = () => {
                             onClick={() => setFilter(item)}
                             className={`rounded-full px-5 py-2.5 text-sm font-bold transition ${
                                 filter === item
-                                    ? "bg-[#df7855] text-white"
-                                    : "border border-gray-300 bg-white text-gray-700 hover:border-[#df7855] hover:text-[#df7855]"
+                                    ? "bg-brand-500 text-white"
+                                    : "border border-ink-300 bg-white text-ink-700 hover:border-brand-500 hover:text-brand-500"
                             }`}
                         >
                             {item}
@@ -233,11 +233,11 @@ const AdminBookings = () => {
 
                 {/* Loading */}
                 {loading && (
-                    <div className="rounded-2xl border border-gray-200 bg-white p-12 text-center shadow-sm">
+                    <div className="rounded-2xl border border-ink-200 bg-white p-12 text-center shadow-sm">
 
-                        <div className="mx-auto mb-4 h-8 w-8 animate-spin rounded-full border-4 border-gray-200 border-t-[#df7855]"></div>
+                        <div className="mx-auto mb-4 h-8 w-8 animate-spin rounded-full border-4 border-ink-200 border-t-brand-500"></div>
 
-                        <p className="text-gray-600">
+                        <p className="text-ink-600">
                             Loading bookings...
                         </p>
 
@@ -247,13 +247,13 @@ const AdminBookings = () => {
 
                 {/* No bookings */}
                 {!loading && filteredBookings.length === 0 && (
-                    <div className="rounded-2xl border border-gray-200 bg-white p-12 text-center shadow-sm">
+                    <div className="rounded-2xl border border-ink-200 bg-white p-12 text-center shadow-sm">
 
-                        <h2 className="text-xl font-bold text-gray-900">
+                        <h2 className="text-xl font-bold text-ink-900">
                             No bookings found
                         </h2>
 
-                        <p className="mt-2 text-gray-500">
+                        <p className="mt-2 text-ink-500">
                             There are no bookings matching the selected filter.
                         </p>
 
@@ -290,18 +290,18 @@ const AdminBookings = () => {
                             return (
                                 <div
                                     key={booking.id}
-                                    className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm"
+                                    className="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-sm"
                                 >
 
                                     {/* Booking Header */}
-                                    <div className="flex flex-col gap-4 border-b border-gray-100 px-6 py-5 lg:flex-row lg:items-center lg:justify-between">
+                                    <div className="flex flex-col gap-4 border-b border-ink-100 px-6 py-5 lg:flex-row lg:items-center lg:justify-between">
 
                                         <div>
-                                            <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                 Booking
                                             </p>
 
-                                            <h2 className="mt-1 text-2xl font-bold text-gray-900">
+                                            <h2 className="mt-1 text-2xl font-bold text-ink-900">
                                                 #{booking.id}
                                             </h2>
                                         </div>
@@ -326,17 +326,17 @@ const AdminBookings = () => {
                                     <div className="grid gap-7 px-6 py-6 md:grid-cols-2 lg:grid-cols-4">
 
                                         <div>
-                                            <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                 Patient
                                             </p>
 
-                                            <p className="mt-2 font-bold text-gray-900">
+                                            <p className="mt-2 font-bold text-ink-900">
                                                 {booking.userName ||
                                                     "Not available"}
                                             </p>
 
                                             {booking.userEmail && (
-                                                <p className="mt-1 break-all text-sm text-gray-500">
+                                                <p className="mt-1 break-all text-sm text-ink-500">
                                                     {booking.userEmail}
                                                 </p>
                                             )}
@@ -344,11 +344,11 @@ const AdminBookings = () => {
 
 
                                         <div>
-                                            <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                 Hospital
                                             </p>
 
-                                            <p className="mt-2 font-semibold text-gray-900">
+                                            <p className="mt-2 font-semibold text-ink-900">
                                                 {booking.hospitalName ||
                                                     "Not available"}
                                             </p>
@@ -356,16 +356,16 @@ const AdminBookings = () => {
 
 
                                         <div>
-                                            <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                 Service
                                             </p>
 
-                                            <p className="mt-2 font-semibold text-gray-900">
+                                            <p className="mt-2 font-semibold text-ink-900">
                                                 {booking.serviceName ||
                                                     "Not available"}
                                             </p>
 
-                                            <p className="mt-1 text-sm text-gray-500">
+                                            <p className="mt-1 text-sm text-ink-500">
                                                 ₹
                                                 {booking.servicePrice ??
                                                     booking.price ??
@@ -375,17 +375,17 @@ const AdminBookings = () => {
 
 
                                         <div>
-                                            <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                 Appointment
                                             </p>
 
-                                            <p className="mt-2 font-semibold text-gray-900">
+                                            <p className="mt-2 font-semibold text-ink-900">
                                                 {formatDate(
                                                     booking.appointmentDate
                                                 )}
                                             </p>
 
-                                            <p className="mt-1 text-sm text-gray-500">
+                                            <p className="mt-1 text-sm text-ink-500">
                                                 {formatTime(
                                                     booking.appointmentTime
                                                 )}
@@ -399,13 +399,13 @@ const AdminBookings = () => {
                                     {booking.notes && (
                                         <div className="px-6 pb-6">
 
-                                            <div className="rounded-xl bg-gray-50 p-4">
+                                            <div className="rounded-xl bg-ink-50 p-4">
 
-                                                <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                                <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                     Patient Notes
                                                 </p>
 
-                                                <p className="mt-2 text-sm leading-6 text-gray-700">
+                                                <p className="mt-2 text-sm leading-6 text-ink-700">
                                                     {booking.notes}
                                                 </p>
 
@@ -416,17 +416,17 @@ const AdminBookings = () => {
 
 
                                     {/* Admin Actions */}
-                                    <div className="flex flex-col gap-4 border-t border-gray-100 bg-gray-50 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
+                                    <div className="flex flex-col gap-4 border-t border-ink-100 bg-ink-50 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
 
                                         <div>
 
                                             {booking.status === "PENDING" && (
                                                 <>
-                                                    <p className="font-bold text-gray-900">
+                                                    <p className="font-bold text-ink-900">
                                                         Action required
                                                     </p>
 
-                                                    <p className="mt-1 text-sm text-gray-500">
+                                                    <p className="mt-1 text-sm text-ink-500">
                                                         Review this appointment request.
                                                     </p>
                                                 </>
@@ -438,7 +438,7 @@ const AdminBookings = () => {
                                                         Appointment approved
                                                     </p>
 
-                                                    <p className="mt-1 text-sm text-gray-500">
+                                                    <p className="mt-1 text-sm text-ink-500">
                                                         The requested slot is confirmed.
                                                     </p>
                                                 </>
@@ -450,31 +450,31 @@ const AdminBookings = () => {
                                                         Appointment rejected
                                                     </p>
 
-                                                    <p className="mt-1 text-sm text-gray-500">
+                                                    <p className="mt-1 text-sm text-ink-500">
                                                         The requested appointment was not accepted.
                                                     </p>
                                                 </>
                                             )}
 
                                             {booking.status === "CANCELLED" && (
-                                                <p className="font-medium text-gray-500">
+                                                <p className="font-medium text-ink-500">
                                                     This booking was cancelled.
                                                 </p>
                                             )}
 
                                             {booking.status === "COMPLETED" && (
-                                                <p className="font-medium text-blue-700">
+                                                <p className="font-medium text-brand-700">
                                                     This appointment has been completed.
                                                 </p>
                                             )}
 
                                             {booking.status === "CONFIRMED" && (
                                                 <>
-                                                    <p className="font-bold text-gray-900">
+                                                    <p className="font-bold text-ink-900">
                                                         Legacy booking
                                                     </p>
 
-                                                    <p className="mt-1 text-sm text-gray-500">
+                                                    <p className="mt-1 text-sm text-ink-500">
                                                         You can approve or reject this older booking.
                                                     </p>
                                                 </>
@@ -516,7 +516,7 @@ const AdminBookings = () => {
                                                         approveLoading ||
                                                         rejectLoading
                                                     }
-                                                    className="rounded-xl bg-[#df7855] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#cc6848] disabled:cursor-not-allowed disabled:opacity-50"
+                                                    className="rounded-xl bg-brand-500 px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-600 disabled:cursor-not-allowed disabled:opacity-50"
                                                 >
                                                     {approveLoading
                                                         ? "Approving..."

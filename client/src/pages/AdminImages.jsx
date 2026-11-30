@@ -551,9 +551,9 @@ function AdminImages() {
 
         return (
 
-            <div className="min-h-screen bg-[#faf9f7]">
+            <div className="min-h-screen bg-ink-50">
 
-                <header className="border-b border-ink-200/70 bg-[#faf9f7]">
+                <header className="border-b border-ink-200/70 bg-ink-50">
 
                     <div className="mx-auto flex h-20 max-w-7xl items-center px-6">
 
@@ -623,14 +623,14 @@ function AdminImages() {
 
     return (
 
-        <div className="min-h-screen bg-[#faf9f7] text-ink-900">
+        <div className="min-h-screen bg-ink-50 text-ink-900">
 
 
             {/* =================================================
                 NAVBAR
             ================================================= */}
 
-            <header className="border-b border-ink-200/70 bg-[#faf9f7]">
+            <header className="border-b border-ink-200/70 bg-ink-50">
 
                 <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
 
@@ -841,7 +841,7 @@ function AdminImages() {
                                 <button
                                     type="button"
                                     onClick={openFilePicker}
-                                    className="group w-full rounded-3xl border-2 border-dashed border-ink-300 bg-[#faf9f7] px-6 py-14 text-center transition hover:border-brand-400 hover:bg-brand-50"
+                                    className="group w-full rounded-3xl border-2 border-dashed border-ink-300 bg-ink-50 px-6 py-14 text-center transition hover:border-brand-400 hover:bg-brand-50"
                                 >
 
                                     <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-brand-100 text-3xl transition group-hover:scale-105">
@@ -864,7 +864,7 @@ function AdminImages() {
 
                             ) : (
 
-                                <div className="overflow-hidden rounded-3xl border border-ink-200 bg-[#faf9f7]">
+                                <div className="overflow-hidden rounded-3xl border border-ink-200 bg-ink-50">
 
                                     <div className="relative">
 

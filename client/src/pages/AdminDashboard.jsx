@@ -141,13 +141,13 @@ function AdminDashboard() {
 
     return (
 
-        <div className="min-h-screen bg-[#faf9f7] text-ink-900">
+        <div className="min-h-screen bg-ink-50 text-ink-900">
 
             {/* =================================================
                 TOP NAVIGATION
             ================================================= */}
 
-            <header className="sticky top-0 z-20 border-b border-ink-200/70 bg-[#faf9f7]/95 backdrop-blur">
+            <header className="sticky top-0 z-20 border-b border-ink-200/70 bg-ink-50/95 backdrop-blur">
 
                 <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
 

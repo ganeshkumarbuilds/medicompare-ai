@@ -482,7 +482,7 @@ function HospitalDetails() {
 
         return (
 
-            <div className="min-h-screen bg-[#faf9f7] text-ink-900">
+            <div className="min-h-screen bg-ink-50 text-ink-900">
 
                 <Navbar />
 
@@ -575,7 +575,7 @@ const displayImage =
 
     return (
 
-        <div className="min-h-screen bg-[#faf9f7] text-ink-900">
+        <div className="min-h-screen bg-ink-50 text-ink-900">
 
             <Navbar />
 
@@ -1525,7 +1525,7 @@ function HospitalDetailsSkeleton() {
 
     return (
 
-        <div className="min-h-screen bg-[#faf9f7]">
+        <div className="min-h-screen bg-ink-50">
 
             <Navbar />
 

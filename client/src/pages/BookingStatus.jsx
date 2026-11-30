@@ -57,13 +57,13 @@ const BookingStatus = () => {
                 return "bg-red-100 text-red-700";
 
             case "CANCELLED":
-                return "bg-gray-100 text-gray-600";
+                return "bg-ink-100 text-ink-600";
 
             case "COMPLETED":
-                return "bg-blue-100 text-blue-700";
+                return "bg-brand-100 text-brand-700";
 
             default:
-                return "bg-gray-100 text-gray-600";
+                return "bg-ink-100 text-ink-600";
         }
     };
 
@@ -127,18 +127,18 @@ const BookingStatus = () => {
         <>
             <Navbar />
 
-            <main className="min-h-screen bg-[#faf9f7] px-6 py-12">
+            <main className="min-h-screen bg-ink-50 px-6 py-12">
                 <div className="mx-auto max-w-6xl">
 
                     {/* Header */}
                     <div className="mb-10">
                         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
                             <div>
-                                <h1 className="text-4xl font-bold tracking-tight text-gray-900">
+                                <h1 className="text-4xl font-bold tracking-tight text-ink-900">
                                     My Bookings
                                 </h1>
 
-                                <p className="mt-2 text-base text-gray-600">
+                                <p className="mt-2 text-base text-ink-600">
                                     Track the status of all your appointment requests.
                                 </p>
                             </div>
@@ -146,7 +146,7 @@ const BookingStatus = () => {
                             <button
                                 onClick={getBookings}
                                 disabled={loading}
-                                className="rounded-xl border border-gray-300 bg-white px-5 py-3 text-sm font-bold text-gray-700 shadow-sm transition hover:border-[#df7855] hover:text-[#df7855] disabled:cursor-not-allowed disabled:opacity-50"
+                                className="rounded-xl border border-ink-300 bg-white px-5 py-3 text-sm font-bold text-ink-700 shadow-sm transition hover:border-brand-500 hover:text-brand-500 disabled:cursor-not-allowed disabled:opacity-50"
                             >
                                 {loading ? "Refreshing..." : "Refresh Status"}
                             </button>
@@ -156,10 +156,10 @@ const BookingStatus = () => {
 
                     {/* Loading */}
                     {loading && (
-                        <div className="rounded-2xl border border-gray-200 bg-white p-10 text-center shadow-sm">
-                            <div className="mx-auto mb-4 h-8 w-8 animate-spin rounded-full border-4 border-gray-200 border-t-[#df7855]"></div>
+                        <div className="rounded-2xl border border-ink-200 bg-white p-10 text-center shadow-sm">
+                            <div className="mx-auto mb-4 h-8 w-8 animate-spin rounded-full border-4 border-ink-200 border-t-brand-500"></div>
 
-                            <p className="text-gray-600">
+                            <p className="text-ink-600">
                                 Loading your bookings...
                             </p>
                         </div>
@@ -189,16 +189,16 @@ const BookingStatus = () => {
 
                     {/* No bookings */}
                     {!loading && !error && bookings.length === 0 && (
-                        <div className="rounded-2xl border border-gray-200 bg-white p-12 text-center shadow-sm">
-                            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#fff1eb] text-2xl">
+                        <div className="rounded-2xl border border-ink-200 bg-white p-12 text-center shadow-sm">
+                            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-brand-50 text-2xl">
                                 📅
                             </div>
 
-                            <h2 className="mt-5 text-2xl font-bold text-gray-900">
+                            <h2 className="mt-5 text-2xl font-bold text-ink-900">
                                 No bookings yet
                             </h2>
 
-                            <p className="mx-auto mt-2 max-w-md text-gray-600">
+                            <p className="mx-auto mt-2 max-w-md text-ink-600">
                                 You haven't requested any appointments yet.
                                 Visit a hospital and request an appointment to see it here.
                             </p>
@@ -213,18 +213,18 @@ const BookingStatus = () => {
                             {bookings.map((booking) => (
                                 <div
                                     key={booking.id}
-                                    className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm"
+                                    className="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-sm"
                                 >
 
                                     {/* Top section */}
-                                    <div className="flex flex-col gap-4 border-b border-gray-100 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
+                                    <div className="flex flex-col gap-4 border-b border-ink-100 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
 
                                         <div>
-                                            <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                 Booking
                                             </p>
 
-                                            <h2 className="mt-1 text-xl font-bold text-gray-900">
+                                            <h2 className="mt-1 text-xl font-bold text-ink-900">
                                                 #{booking.id}
                                             </h2>
                                         </div>
@@ -244,44 +244,44 @@ const BookingStatus = () => {
                                     <div className="grid gap-6 px-6 py-6 md:grid-cols-2 lg:grid-cols-4">
 
                                         <div>
-                                            <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                 Hospital
                                             </p>
 
-                                            <p className="mt-2 font-semibold text-gray-900">
+                                            <p className="mt-2 font-semibold text-ink-900">
                                                 {booking.hospitalName || "Not available"}
                                             </p>
                                         </div>
 
 
                                         <div>
-                                            <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                 Service
                                             </p>
 
-                                            <p className="mt-2 font-semibold text-gray-900">
+                                            <p className="mt-2 font-semibold text-ink-900">
                                                 {booking.serviceName || "Not available"}
                                             </p>
                                         </div>
 
 
                                         <div>
-                                            <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                 Appointment Date
                                             </p>
 
-                                            <p className="mt-2 font-semibold text-gray-900">
+                                            <p className="mt-2 font-semibold text-ink-900">
                                                 {formatDate(booking.appointmentDate)}
                                             </p>
                                         </div>
 
 
                                         <div>
-                                            <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                 Appointment Time
                                             </p>
 
-                                            <p className="mt-2 font-semibold text-gray-900">
+                                            <p className="mt-2 font-semibold text-ink-900">
                                                 {formatTime(booking.appointmentTime)}
                                             </p>
                                         </div>
@@ -291,13 +291,13 @@ const BookingStatus = () => {
 
                                     {/* Price */}
                                     <div className="px-6 pb-5">
-                                        <div className="inline-flex rounded-xl bg-gray-50 px-4 py-3">
+                                        <div className="inline-flex rounded-xl bg-ink-50 px-4 py-3">
                                             <div>
-                                                <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                                                <p className="text-xs font-bold uppercase tracking-wider text-ink-400">
                                                     Service Price
                                                 </p>
 
-                                                <p className="mt-1 text-lg font-bold text-gray-900">
+                                                <p className="mt-1 text-lg font-bold text-ink-900">
                                                     ₹
                                                     {booking.servicePrice ??
                                                         booking.price ??
@@ -318,7 +318,7 @@ const BookingStatus = () => {
                                                     ? "bg-red-50"
                                                     : booking.status === "PENDING"
                                                     ? "bg-amber-50"
-                                                    : "bg-gray-50"
+                                                    : "bg-ink-50"
                                             }`}
                                         >
                                             <p
@@ -329,7 +329,7 @@ const BookingStatus = () => {
                                                         ? "text-red-700"
                                                         : booking.status === "PENDING"
                                                         ? "text-amber-700"
-                                                        : "text-gray-600"
+                                                        : "text-ink-600"
                                                 }`}
                                             >
                                                 {getStatusMessage(

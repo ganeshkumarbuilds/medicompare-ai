@@ -1,6 +1,7 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import "./Home.css";
+import FeatureTour from "../components/FeatureTour";
 
 const factors = [
     ["Quality", 40, "The platform rating blends with patient ratings as more reviews arrive. At 20 reviews, the patient average receives the full weight."],
@@ -30,11 +31,7 @@ export default function Home() {
                     <div className="care-options">{factors.map(([name], i) => <button key={name} aria-pressed={selected === i} onClick={() => setSelected(i)}>{name}</button>)}</div>
                 </section>
             </section>
-            <section id="journey"><h2>Plan your visit</h2><div className="care-grid">{[
-                ["Compare hospitals", "Build a shortlist and see prices, ratings and service availability side by side.", "/compare"],
-                ["Explore recommendations", "Use your preferences to narrow the list and read the reasoning behind a match.", "/recommendations"],
-                ["Book an appointment", "Choose a service and an open time. Track your request through hospital approval.", "/booking"]
-            ].map(([title, copy, to]) => <Link key={to} to={to}><h3>{title} <span>↗</span></h3><p>{copy}</p></Link>)}</div></section>
+            <FeatureTour />
         </main>
     </div>;
 }

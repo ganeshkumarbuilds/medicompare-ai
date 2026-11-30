@@ -1,3 +1,4 @@
+import AccountIntro from "../components/AccountIntro";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { API_BASE_URL as API_URL } from "../config";
@@ -57,17 +58,18 @@ function ForgotPassword() {
     }
 
     return (
-        <div className="flex min-h-screen items-center justify-center bg-[#f8fafc] px-6 py-10">
+        <div className="account-layout">
+            <AccountIntro />
 
-            <div className="w-full max-w-[576px] rounded-[24px] border border-[#dfe3ea] bg-white px-12 py-16 shadow-sm">
+            <div className="w-full max-w-[576px] rounded-[24px] border border-ink-200 bg-white px-12 py-16 shadow-sm">
 
                 <div className="text-center">
 
-                    <h1 className="text-[36px] font-medium tracking-tight text-[#080808]">
+                    <h1 className="text-[36px] font-medium tracking-tight text-ink-900">
                         Forgot password
                     </h1>
 
-                    <p className="mt-3 text-[18px] text-[#61708a]">
+                    <p className="mt-3 text-[18px] text-ink-500">
                         Enter your email and we'll send you a link to reset your password.
                     </p>
 
@@ -94,7 +96,7 @@ function ForgotPassword() {
                             }}
                             placeholder="Email id"
                             autoComplete="email"
-                            className="h-[64px] w-full rounded-full border border-[#d5dbe4] bg-white px-7 text-[18px] text-[#344054] outline-none transition placeholder:text-[#63718a] focus:border-[#5b5bf7] focus:ring-4 focus:ring-[#5b5bf7]/10"
+                            className="h-[64px] w-full rounded-full border border-ink-200 bg-white px-7 text-[18px] text-ink-700 outline-none transition placeholder:text-ink-500 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/10"
                         />
 
                         {error && (
@@ -106,7 +108,7 @@ function ForgotPassword() {
                         <button
                             type="submit"
                             disabled={loading}
-                            className="mt-6 h-[60px] w-full rounded-full bg-[#5b5bf6] text-[20px] font-normal text-white shadow-sm transition hover:bg-[#4c4ceb] disabled:cursor-not-allowed disabled:opacity-60"
+                            className="mt-6 h-[60px] w-full rounded-full bg-brand-500 text-[20px] font-normal text-white shadow-sm transition hover:bg-brand-600 disabled:cursor-not-allowed disabled:opacity-60"
                         >
                             {loading ? "Sending..." : "Send reset link"}
                         </button>
@@ -114,11 +116,11 @@ function ForgotPassword() {
 
                 )}
 
-                <p className="mt-8 text-center text-[18px] text-[#61708a]">
+                <p className="mt-8 text-center text-[18px] text-ink-500">
                     <button
                         type="button"
                         onClick={() => navigate("/login")}
-                        className="text-[#5151f5] transition hover:text-[#3838d8]"
+                        className="text-brand-500 transition hover:text-brand-700"
                     >
                         ← Back to login
                     </button>

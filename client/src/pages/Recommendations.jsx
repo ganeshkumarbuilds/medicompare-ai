@@ -227,7 +227,7 @@ function Recommendations() {
     }
 
     return (
-        <div className="min-h-screen bg-slate-50">
+        <div className="min-h-screen bg-ink-50">
             <Navbar />
 
             <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
@@ -235,15 +235,15 @@ function Recommendations() {
                 {/* Header */}
                 <section className="mb-8">
                     <div className="max-w-3xl">
-                        <p className="mb-2 text-sm font-bold uppercase tracking-wider text-blue-600">
+                        <p className="mb-2 text-sm font-bold uppercase tracking-wider text-brand-600">
                             AI-Powered Healthcare Matching
                         </p>
 
-                        <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                        <h1 className="text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">
                             Find the right hospital for you
                         </h1>
 
-                        <p className="mt-3 text-base leading-7 text-slate-600">
+                        <p className="mt-3 text-base leading-7 text-ink-600">
                             Tell MediCompare what you need. We compare
                             services, prices, location, hospital ratings,
                             and real user reviews to rank suitable
@@ -253,7 +253,7 @@ function Recommendations() {
                 </section>
 
                 {/* Search Form */}
-                <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+                <section className="rounded-2xl border border-ink-200 bg-white p-6 shadow-sm sm:p-8">
                     <form onSubmit={handleSubmit}>
 
                         <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -262,7 +262,7 @@ function Recommendations() {
                             <div>
                                 <label
                                     htmlFor="service"
-                                    className="mb-2 block text-sm font-bold text-slate-700"
+                                    className="mb-2 block text-sm font-bold text-ink-700"
                                 >
                                     Healthcare Service
                                 </label>
@@ -272,7 +272,7 @@ function Recommendations() {
                                     name="service"
                                     value={form.service}
                                     onChange={handleChange}
-                                    className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+                                    className="w-full rounded-xl border border-ink-300 bg-white px-4 py-3 text-sm text-ink-800 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
                                 >
                                     <option value="">
                                         Select a service
@@ -293,7 +293,7 @@ function Recommendations() {
                             <div>
                                 <label
                                     htmlFor="city"
-                                    className="mb-2 block text-sm font-bold text-slate-700"
+                                    className="mb-2 block text-sm font-bold text-ink-700"
                                 >
                                     Preferred City
                                 </label>
@@ -303,7 +303,7 @@ function Recommendations() {
                                     name="city"
                                     value={form.city}
                                     onChange={handleChange}
-                                    className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+                                    className="w-full rounded-xl border border-ink-300 bg-white px-4 py-3 text-sm text-ink-800 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
                                 >
                                     <option value="">
                                         Any city
@@ -324,7 +324,7 @@ function Recommendations() {
                             <div>
                                 <label
                                     htmlFor="maxBudget"
-                                    className="mb-2 block text-sm font-bold text-slate-700"
+                                    className="mb-2 block text-sm font-bold text-ink-700"
                                 >
                                     Maximum Budget (₹)
                                 </label>
@@ -337,7 +337,7 @@ function Recommendations() {
                                     placeholder="e.g. 1000"
                                     value={form.maxBudget}
                                     onChange={handleChange}
-                                    className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-slate-800 outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+                                    className="w-full rounded-xl border border-ink-300 px-4 py-3 text-sm text-ink-800 outline-none transition placeholder:text-ink-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
                                 />
                             </div>
 
@@ -345,7 +345,7 @@ function Recommendations() {
                             <div>
                                 <label
                                     htmlFor="minRating"
-                                    className="mb-2 block text-sm font-bold text-slate-700"
+                                    className="mb-2 block text-sm font-bold text-ink-700"
                                 >
                                     Minimum Rating
                                 </label>
@@ -355,7 +355,7 @@ function Recommendations() {
                                     name="minRating"
                                     value={form.minRating}
                                     onChange={handleChange}
-                                    className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+                                    className="w-full rounded-xl border border-ink-300 bg-white px-4 py-3 text-sm text-ink-800 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
                                 >
                                     <option value="">
                                         Any rating
@@ -379,7 +379,7 @@ function Recommendations() {
                             <div>
                                 <label
                                     htmlFor="hospitalType"
-                                    className="mb-2 block text-sm font-bold text-slate-700"
+                                    className="mb-2 block text-sm font-bold text-ink-700"
                                 >
                                     Hospital Type
                                 </label>
@@ -389,7 +389,7 @@ function Recommendations() {
                                     name="hospitalType"
                                     value={form.hospitalType}
                                     onChange={handleChange}
-                                    className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+                                    className="w-full rounded-xl border border-ink-300 bg-white px-4 py-3 text-sm text-ink-800 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
                                 >
                                     <option value="">
                                         Any type
@@ -412,7 +412,7 @@ function Recommendations() {
                             <button
                                 type="submit"
                                 disabled={loading}
-                                className="rounded-xl bg-blue-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-60"
+                                className="rounded-xl bg-brand-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-brand-700 disabled:cursor-not-allowed disabled:opacity-60"
                             >
                                 {loading
                                     ? "Finding hospitals..."
@@ -422,7 +422,7 @@ function Recommendations() {
                             <button
                                 type="button"
                                 onClick={resetForm}
-                                className="rounded-xl border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-slate-700 transition hover:bg-slate-50"
+                                className="rounded-xl border border-ink-300 bg-white px-6 py-3 text-sm font-bold text-ink-700 transition hover:bg-ink-50"
                             >
                                 Reset
                             </button>
@@ -438,18 +438,18 @@ function Recommendations() {
 
                 {/* AI Explanation */}
                 {aiExplanation && (
-                    <section className="mt-8 rounded-2xl border border-blue-200 bg-blue-50 p-6 shadow-sm sm:p-8">
+                    <section className="mt-8 rounded-2xl border border-brand-200 bg-brand-50 p-6 shadow-sm sm:p-8">
                         <div className="flex items-start gap-4">
-                            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-xl text-white">
+                            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-600 text-xl text-white">
                                 ✨
                             </div>
 
                             <div>
-                                <h2 className="text-xl font-extrabold text-slate-900">
+                                <h2 className="text-xl font-extrabold text-ink-900">
                                     MediCompare AI's analysis
                                 </h2>
 
-                                <p className="mt-3 whitespace-pre-wrap text-sm leading-7 text-slate-700">
+                                <p className="mt-3 whitespace-pre-wrap text-sm leading-7 text-ink-700">
                                     {aiExplanation}
                                 </p>
                             </div>
@@ -463,16 +463,16 @@ function Recommendations() {
 
                         <div className="mb-5 flex items-end justify-between gap-4">
                             <div>
-                                <p className="text-sm font-bold uppercase tracking-wider text-blue-600">
+                                <p className="text-sm font-bold uppercase tracking-wider text-brand-600">
                                     Recommended for you
                                 </p>
 
-                                <h2 className="mt-1 text-2xl font-extrabold text-slate-900">
+                                <h2 className="mt-1 text-2xl font-extrabold text-ink-900">
                                     Top matching hospitals
                                 </h2>
                             </div>
 
-                            <span className="rounded-full bg-slate-100 px-3 py-1 text-sm font-bold text-slate-600">
+                            <span className="rounded-full bg-ink-100 px-3 py-1 text-sm font-bold text-ink-600">
                                 {recommendations.length} matches
                             </span>
                         </div>
@@ -485,15 +485,15 @@ function Recommendations() {
                                             hospital.hospitalId ||
                                             index
                                         }
-                                        className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+                                        className="rounded-2xl border border-ink-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
                                     >
                                         {/* Rank */}
                                         <div className="mb-4 flex items-center justify-between">
-                                            <span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-extrabold text-blue-700">
+                                            <span className="rounded-full bg-brand-50 px-3 py-1 text-xs font-extrabold text-brand-700">
                                                 #{index + 1} Recommended
                                             </span>
 
-                                            <span className="text-sm font-bold text-slate-500">
+                                            <span className="text-sm font-bold text-ink-500">
                                                 Score{" "}
                                                 {Number(
                                                     hospital.score || 0
@@ -502,11 +502,11 @@ function Recommendations() {
                                         </div>
 
                                         {/* Hospital name */}
-                                        <h3 className="text-xl font-extrabold text-slate-900">
+                                        <h3 className="text-xl font-extrabold text-ink-900">
                                             {hospital.hospitalName}
                                         </h3>
 
-                                        <p className="mt-1 text-sm text-slate-500">
+                                        <p className="mt-1 text-sm text-ink-500">
                                             📍 {hospital.city}
                                             {hospital.hospitalType
                                                 ? ` • ${hospital.hospitalType}`
@@ -516,12 +516,12 @@ function Recommendations() {
                                         {/* Metrics */}
                                         <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
 
-                                            <div className="rounded-xl bg-slate-50 p-3">
-                                                <p className="text-xs font-semibold text-slate-500">
+                                            <div className="rounded-xl bg-ink-50 p-3">
+                                                <p className="text-xs font-semibold text-ink-500">
                                                     Rating
                                                 </p>
 
-                                                <p className="mt-1 font-extrabold text-slate-900">
+                                                <p className="mt-1 font-extrabold text-ink-900">
                                                     ⭐{" "}
                                                     {Number(
                                                         hospital.rating || 0
@@ -529,23 +529,23 @@ function Recommendations() {
                                                 </p>
                                             </div>
 
-                                            <div className="rounded-xl bg-slate-50 p-3">
-                                                <p className="text-xs font-semibold text-slate-500">
+                                            <div className="rounded-xl bg-ink-50 p-3">
+                                                <p className="text-xs font-semibold text-ink-500">
                                                     Reviews
                                                 </p>
 
-                                                <p className="mt-1 font-extrabold text-slate-900">
+                                                <p className="mt-1 font-extrabold text-ink-900">
                                                     {hospital.reviewCount ||
                                                         0}
                                                 </p>
                                             </div>
 
-                                            <div className="rounded-xl bg-slate-50 p-3">
-                                                <p className="text-xs font-semibold text-slate-500">
+                                            <div className="rounded-xl bg-ink-50 p-3">
+                                                <p className="text-xs font-semibold text-ink-500">
                                                     Review Avg.
                                                 </p>
 
-                                                <p className="mt-1 font-extrabold text-slate-900">
+                                                <p className="mt-1 font-extrabold text-ink-900">
                                                     {Number(
                                                         hospital.reviewAverage ||
                                                             0
@@ -553,12 +553,12 @@ function Recommendations() {
                                                 </p>
                                             </div>
 
-                                            <div className="rounded-xl bg-slate-50 p-3">
-                                                <p className="text-xs font-semibold text-slate-500">
+                                            <div className="rounded-xl bg-ink-50 p-3">
+                                                <p className="text-xs font-semibold text-ink-500">
                                                     Service Price
                                                 </p>
 
-                                                <p className="mt-1 font-extrabold text-slate-900">
+                                                <p className="mt-1 font-extrabold text-ink-900">
                                                     ₹
                                                     {Number(
                                                         hospital.servicePrice ||
@@ -588,7 +588,7 @@ function Recommendations() {
                                             hospital.reasons.length >
                                                 0 && (
                                                 <div className="mt-5">
-                                                    <p className="mb-2 text-sm font-extrabold text-slate-800">
+                                                    <p className="mb-2 text-sm font-extrabold text-ink-800">
                                                         Why it matched
                                                     </p>
 
@@ -607,7 +607,7 @@ function Recommendations() {
                                                                         key={
                                                                             reasonIndex
                                                                         }
-                                                                        className="flex gap-2 text-sm leading-6 text-slate-600"
+                                                                        className="flex gap-2 text-sm leading-6 text-ink-600"
                                                                     >
                                                                         <span className="mt-1 text-emerald-600">
                                                                             ✓
@@ -633,7 +633,7 @@ function Recommendations() {
                                                     hospital.hospitalId
                                                 )
                                             }
-                                            className="mt-6 w-full rounded-xl bg-slate-900 px-5 py-3 text-sm font-bold text-white transition hover:bg-slate-800"
+                                            className="mt-6 w-full rounded-xl bg-ink-900 px-5 py-3 text-sm font-bold text-white transition hover:bg-ink-800"
                                         >
                                             View Hospital
                                         </button>
@@ -650,16 +650,16 @@ function Recommendations() {
                     recommendations.length === 0 &&
                     aiExplanation &&
                     (
-                        <section className="mt-8 rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm">
+                        <section className="mt-8 rounded-2xl border border-ink-200 bg-white p-8 text-center shadow-sm">
                             <div className="text-4xl">
                                 🔎
                             </div>
 
-                            <h2 className="mt-3 text-xl font-extrabold text-slate-900">
+                            <h2 className="mt-3 text-xl font-extrabold text-ink-900">
                                 No matching hospitals found
                             </h2>
 
-                            <p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-slate-500">
+                            <p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-ink-500">
                                 Try increasing your budget, lowering
                                 the minimum rating, or choosing
                                 another city.

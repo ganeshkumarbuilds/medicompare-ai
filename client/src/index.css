@@ -1,27 +1,27 @@
 @import "tailwindcss";
 
 @theme {
-    --color-brand-50: #fff7f2;
-    --color-brand-100: #fde9dc;
-    --color-brand-200: #f8cfba;
-    --color-brand-300: #f2ae8d;
-    --color-brand-400: #e98c68;
-    --color-brand-500: #d97757;
-    --color-brand-600: #c46143;
-    --color-brand-700: #a84e37;
-    --color-brand-800: #883f30;
-    --color-brand-900: #71382e;
+    --color-brand-50: #eef6ef;
+    --color-brand-100: #dcece1;
+    --color-brand-200: #badac6;
+    --color-brand-300: #8dbda2;
+    --color-brand-400: #519677;
+    --color-brand-500: #216952;
+    --color-brand-600: #185740;
+    --color-brand-700: #124b3b;
+    --color-brand-800: #103c32;
+    --color-brand-900: #0b3128;
 
-    --color-ink-50: #faf9f7;
-    --color-ink-100: #f1efeb;
-    --color-ink-200: #dedbd5;
-    --color-ink-300: #c4c0b8;
-    --color-ink-400: #918d85;
-    --color-ink-500: #706c65;
-    --color-ink-600: #57534e;
-    --color-ink-700: #403d39;
-    --color-ink-800: #292725;
-    --color-ink-900: #1f1e1c;
+    --color-ink-50: #f6f7f0;
+    --color-ink-100: #ecf0e8;
+    --color-ink-200: #d6dfd3;
+    --color-ink-300: #b7c8bc;
+    --color-ink-400: #647a70;
+    --color-ink-500: #526961;
+    --color-ink-600: #435f53;
+    --color-ink-700: #314d42;
+    --color-ink-800: #233f35;
+    --color-ink-900: #153c35;
 }
 
 html {
@@ -31,8 +31,8 @@ html {
 body {
     margin: 0;
     min-width: 320px;
-    background: #faf9f7;
-    color: #292725;
+    background: var(--color-ink-50);
+    color: var(--color-ink-900);
 
     font-family:
         Inter,
@@ -56,3 +56,36 @@ select {
 button {
     cursor: pointer;
 }
+.account-layout {
+    min-height: 100svh;
+    display: grid;
+    grid-template-columns: minmax(0, 25rem) minmax(0, 30rem);
+    align-content: center;
+    justify-content: center;
+    padding: clamp(1rem, 5vw, 4rem);
+}
+.account-intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: clamp(1.6rem, 4vw, 3.2rem);
+    border-radius: 24px 0 0 24px;
+    color: white;
+    background: radial-gradient(ellipse at top right, #396d54, transparent 65%), var(--color-brand-800);
+}
+.account-brand { font-size: 1.25rem; font-weight: 750; letter-spacing: -.04em; }
+.account-brand span, .account-title em { color: #d8f5a5; }
+.account-title { font-size: clamp(2.6rem, 5vw, 4.3rem); line-height: 1; letter-spacing: -.065em; }
+.account-title em { font-family: Georgia, serif; }
+.account-title + p { margin-top: 1.4rem; line-height: 1.65; color: #e2efe4; }
+.account-layout > div { max-width: none; border-radius: 0 24px 24px 0; padding: clamp(1.5rem, 4vw, 3rem); }
+.account-layout h1 { margin-top: 0; }
+:where(a, button, input, select, textarea):focus-visible { outline: 2px solid var(--color-brand-500); outline-offset: 3px; }
+@media (max-width: 700px) {
+    .account-layout { grid-template-columns: minmax(0, 30rem); }
+    .account-intro { border-radius: 20px 20px 0 0; padding: 1.1rem 1.5rem; }
+    .account-intro > div { display: none; }
+    .account-layout > div { border-radius: 0 0 20px 20px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

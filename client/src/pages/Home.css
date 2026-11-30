@@ -16,3 +16,34 @@
 #journey{padding:0 0 4rem}#journey h2{font-size:2rem;font-weight:650;letter-spacing:-.05em;margin-bottom:1rem}.care-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.care-grid a{background:white;border:1px solid #d6dfd3;border-radius:14px;padding:1.4rem;transition:transform .2s}.care-grid a:hover{transform:translateY(-3px)}.care-grid h3{font-weight:700;margin-bottom:.5rem}.care-grid span{float:right}.care-home :focus-visible{outline:3px solid #da922b;outline-offset:3px}
 @media(max-width:760px){.care-hero,.care-grid{grid-template-columns:1fr}.care-hero{gap:2rem}.care-home nav a:first-child{display:none}}
 @media(prefers-reduced-motion:reduce){.care-home *{transition:none!important}.care-grid a:hover{transform:none}}
+
+.feature-chapter, .team-panel, .care-footer {
+    display: grid;
+    grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+    gap: clamp(2rem, 7vw, 6rem);
+    padding: clamp(2rem, 5vw, 4rem) 0;
+    border-top: 1px solid var(--color-ink-200);
+}
+.feature-chapter h2, .team-panel h2, .care-footer h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 650;
+    letter-spacing: -.06em;
+    line-height: 1.06;
+    text-wrap: balance;
+}
+.feature-chapter p, .care-footer p { color: var(--color-ink-500); line-height: 1.6; }
+.feature-links { display: grid; gap: .7rem; }
+.feature-links a { padding: 1.25rem 1.5rem; border: 1px solid var(--color-ink-200); background: white; border-radius: 16px; }
+.feature-links a:hover { border-color: var(--color-brand-400); background: var(--color-brand-50); }
+.feature-links h3 { display: flex; justify-content: space-between; gap: .6rem; font-weight: 700; margin-bottom: .3rem; }
+.feature-links span { color: var(--color-brand-500); }
+.team-panel { padding: clamp(1.6rem, 4vw, 3.5rem); border-radius: 24px; background: var(--color-brand-800); color: white; align-items: center; }
+.team-panel .care-kicker { color: #d8f5a5; margin-bottom: .8rem; }
+.team-panel a { display: inline-block; color: #d8f5a5; font-weight: 650; margin-top: 1rem; }
+.care-footer { align-items: center; border: none; }
+.care-footer .care-actions { justify-content: flex-end; margin: 0; }
+.care-footer p { margin-top: .65rem; }
+@media (max-width: 760px) {
+    .feature-chapter, .team-panel, .care-footer { grid-template-columns: 1fr; gap: 1.25rem; }
+    .care-footer .care-actions { justify-content: flex-start; }
+}

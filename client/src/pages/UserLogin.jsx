@@ -120,19 +120,19 @@ function UserLogin() {
     }
 
     return (
-        <div className="flex min-h-screen items-center justify-center bg-[#f8fafc] px-6 py-10">
+        <div className="flex min-h-screen items-center justify-center bg-ink-50 px-6 py-10">
 
-            <div className="w-full max-w-[576px] rounded-[24px] border border-[#dfe3ea] bg-white px-12 py-16 shadow-sm">
+            <div className="w-full max-w-[576px] rounded-[24px] border border-ink-200 bg-white px-12 py-16 shadow-sm">
 
                 {/* HEADING */}
 
                 <div className="text-center">
 
-                    <h1 className="text-[44px] font-medium tracking-tight text-[#080808]">
+                    <h1 className="text-[44px] font-medium tracking-tight text-ink-900">
                         Login
                     </h1>
 
-                    <p className="mt-3 text-[21px] text-[#61708a]">
+                    <p className="mt-3 text-[21px] text-ink-500">
                         Please sign in to continue
                     </p>
 
@@ -150,7 +150,7 @@ function UserLogin() {
 
                     <div className="relative">
 
-                        <span className="pointer-events-none absolute left-9 top-1/2 -translate-y-1/2 text-[#687387]">
+                        <span className="pointer-events-none absolute left-9 top-1/2 -translate-y-1/2 text-ink-500">
 
                             <svg
                                 width="23"
@@ -180,7 +180,7 @@ function UserLogin() {
                             onChange={handleChange}
                             placeholder="Email id"
                             autoComplete="email"
-                            className="h-[72px] w-full rounded-full border border-[#d5dbe4] bg-white pl-[70px] pr-7 text-[20px] text-[#344054] outline-none transition placeholder:text-[#63718a] focus:border-[#5b5bf7] focus:ring-4 focus:ring-[#5b5bf7]/10"
+                            className="h-[72px] w-full rounded-full border border-ink-200 bg-white pl-[70px] pr-7 text-[20px] text-ink-700 outline-none transition placeholder:text-ink-500 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/10"
                         />
 
                     </div>
@@ -190,7 +190,7 @@ function UserLogin() {
 
                     <div className="relative mt-6">
 
-                        <span className="pointer-events-none absolute left-9 top-1/2 -translate-y-1/2 text-[#687387]">
+                        <span className="pointer-events-none absolute left-9 top-1/2 -translate-y-1/2 text-ink-500">
 
                             <svg
                                 width="23"
@@ -223,7 +223,7 @@ function UserLogin() {
                             onChange={handleChange}
                             placeholder="Password"
                             autoComplete="current-password"
-                            className="h-[72px] w-full rounded-full border border-[#d5dbe4] bg-white pl-[70px] pr-7 text-[20px] text-[#344054] outline-none transition placeholder:text-[#63718a] focus:border-[#5b5bf7] focus:ring-4 focus:ring-[#5b5bf7]/10"
+                            className="h-[72px] w-full rounded-full border border-ink-200 bg-white pl-[70px] pr-7 text-[20px] text-ink-700 outline-none transition placeholder:text-ink-500 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/10"
                         />
 
                     </div>
@@ -243,7 +243,7 @@ function UserLogin() {
                     <button
                         type="button"
                         onClick={handleForgotPassword}
-                        className="mt-9 text-left text-[20px] font-normal text-[#5151f5] transition hover:text-[#3838d8]"
+                        className="mt-9 text-left text-[20px] font-normal text-brand-500 transition hover:text-brand-700"
                     >
                         Forgot password?
                     </button>
@@ -254,7 +254,7 @@ function UserLogin() {
                     <button
                         type="submit"
                         disabled={loading}
-                        className="mt-4 h-[67px] w-full rounded-full bg-[#5b5bf6] text-[24px] font-normal text-white shadow-sm transition hover:bg-[#4c4ceb] disabled:cursor-not-allowed disabled:opacity-60"
+                        className="mt-4 h-[67px] w-full rounded-full bg-brand-500 text-[24px] font-normal text-white shadow-sm transition hover:bg-brand-600 disabled:cursor-not-allowed disabled:opacity-60"
                     >
                         {loading ? "Logging in..." : "Login"}
                     </button>
@@ -262,7 +262,7 @@ function UserLogin() {
 
                     {/* REGISTER */}
 
-                    <p className="mt-6 text-center text-[20px] text-[#61708a]">
+                    <p className="mt-6 text-center text-[20px] text-ink-500">
 
                         Don't have an account?{" "}
 
@@ -271,7 +271,7 @@ function UserLogin() {
                             onClick={() =>
                                 navigate("/register")
                             }
-                            className="text-[#5151f5] transition hover:text-[#3838d8]"
+                            className="text-brand-500 transition hover:text-brand-700"
                         >
                             Sign up
                         </button>

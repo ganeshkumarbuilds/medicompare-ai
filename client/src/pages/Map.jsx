@@ -1329,7 +1329,7 @@ function Map() {
                                             route.routeCoordinates
                                         }
                                         pathOptions={{
-                                            color: "#e76f51",
+                                            color: "var(--color-brand-500)",
                                             weight: 6,
                                             opacity: 0.85,
                                         }}
